@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="A taskbar icon with a red unread count badge">
+  <rect width="640" height="300" rx="18" fill="#EEF1F6"/>
+  <rect x="0" y="214" width="640" height="86" fill="#1B1F27"/>
+  <rect x="0" y="214" width="640" height="1" fill="#2C313C"/>
+  <rect x="248" y="230" width="44" height="44" rx="10" fill="#2C313C"/>
+  <rect x="316" y="230" width="44" height="44" rx="10" fill="#2C313C"/>
+  <rect x="452" y="230" width="44" height="44" rx="10" fill="#2C313C"/>
+  <rect x="304" y="226" width="52" height="52" rx="12" fill="#F9FAFB"/>
+  <path d="M318 240h20a5 5 0 0 1 5 5v9a5 5 0 0 1-5 5h-10l-7 5v-5h-3a5 5 0 0 1-5-5v-9a5 5 0 0 1 5-5z" fill="#0F1115"/>
+  <circle cx="350" cy="230" r="15" fill="#E8373C"/>
+  <circle cx="344" cy="230" r="2.2" fill="#FFFFFF"/>
+  <circle cx="350" cy="230" r="2.2" fill="#FFFFFF"/>
+  <circle cx="356" cy="230" r="2.2" fill="#FFFFFF"/>
+  <rect x="120" y="42" width="400" height="150" rx="12" fill="#FFFFFF" stroke="#DDE2EA" stroke-width="2"/>
+  <rect x="140" y="64" width="160" height="10" rx="5" fill="#C9D1DD"/>
+  <rect x="140" y="88" width="260" height="8" rx="4" fill="#E2E7EF"/>
+  <rect x="140" y="108" width="220" height="8" rx="4" fill="#E2E7EF"/>
+  <rect x="140" y="128" width="280" height="8" rx="4" fill="#E2E7EF"/>
+  <rect x="140" y="156" width="90" height="12" rx="6" fill="#E8373C" opacity="0.15"/>
+</svg>

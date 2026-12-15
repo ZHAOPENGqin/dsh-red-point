@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "任务栏小红点",
+    "description": "会话处理完成，或等待你授权/回答时，在 Windows 任务栏的 DeepSeek Harness 图标上显示红色未读数量。打开会话后清除；同一会话只算一次。应用内原有提示不变。仅支持 Windows Desktop，刷新或重启后计数清零。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

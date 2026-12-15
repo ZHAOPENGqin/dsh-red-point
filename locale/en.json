@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Taskbar unread count",
+    "description": "Shows a red unread count on the Windows taskbar icon for sessions that finished or are waiting for your approval or answer. Opening the session clears its mark; one session counts once. The in-app indicators are unchanged. Windows Desktop only; the count resets on refresh or restart.",
+    "detail": "docs/DETAIL.md"
+  }
+}

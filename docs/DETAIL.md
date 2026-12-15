@@ -1,0 +1,1 @@
+![Taskbar icon with a red unread count](preview.svg)
